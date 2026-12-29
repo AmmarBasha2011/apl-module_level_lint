@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة module_level_lint للغة APL
 
 مكتبة module_level_lint للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `module_level_lint`.
